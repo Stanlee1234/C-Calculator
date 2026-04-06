@@ -69,7 +69,6 @@ int main() {
       }
       break;
     default:
-      // Should be unreachable due to validation above
       printf("Unexpected error occurred.\n");
       break;
     }
